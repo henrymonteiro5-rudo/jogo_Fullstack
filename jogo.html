@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="UTF-8">
+  <title>Jogo</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+
+<body>
+
+  <header>
+
+    <span class="logo">Última Faísca</span>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="desenvolvedores.html">Desenvolvedores</a>
+      <a href="jogo.html" class="ativo">Jogar</a>
+      <a href="referencias.html">Referencias</a>
+    </nav>
+    
+  </header>
+
+  <main>
+
+    <section class="palco">
+
+      <canvas id="canvas" width="800" height="500"></canvas>
+      <br>
+      <button id="botaoIniciar" onclick="iniciaJogo()">Iniciar jogo</button>
+
+    </section>
+
+  </main>
+
+  <script src="jogo.js"></script>
+</body>
+</html>

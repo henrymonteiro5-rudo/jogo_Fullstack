@@ -1,0 +1,122 @@
+body {
+    background-color: #12102a;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+
+header {
+    background-color: #0c0a20;
+    padding: 20px;
+    text-align: center;
+}
+
+.logo {
+    color: #00e5ff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    padding: 8px;
+}
+
+nav a:hover {
+    background-color: #00e5ff;
+    color: black;
+}
+
+/* Conteúdo das páginas */
+main {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #00e5ff;
+}
+
+h2 {
+    margin-top: 30px;
+}
+
+h3 {
+    color: #ffd166;
+}
+
+p {
+    line-height: 1.6;
+}
+
+
+.grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #1c1a3d;
+    border: 1px solid #34306a;
+    padding: 15px;
+    flex: 1;
+}
+
+
+.palco {
+    text-align: center;
+    margin-top: 70px;
+}
+
+#canvas {
+    background-color: #0e0c24;
+    border: 2px solid #00e5ff;
+    max-width: 100%;
+}
+
+
+#botaoIniciar {
+    background-color: #00e5ff;
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 30px;
+}
+
+#botaoIniciar:hover {
+    background-color: #ffd166;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #34306a;
+}
+
+a {
+    color: #00e5ff;
+}
+
+.referencias {
+    text-align: center;
+}
+
+.referencias p {
+    margin: 10px auto;
+}
