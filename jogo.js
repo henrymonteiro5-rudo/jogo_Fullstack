@@ -144,6 +144,23 @@ function atualizar() {
         }
     }
 
+       for (let i = tiros.length - 1; i >= 0; i--) {
+        for (let j = inimigos.length - 1; j >= 0; j--) {
+            if (distancia(tiros[i], inimigos[j]) < inimigos[j].raio + 4) {
+                tiros.splice(i, 1);
+                inimigos[j].vida--;
+
+                if (inimigos[j].vida <= 0) {
+                    inimigos.splice(j, 1);
+                    pontos += 10;
+                }
+
+                break;
+            }
+        }
+    }
+
+
 
     if (jogador.vida <= 0) {
         jogador.vida = 0;
